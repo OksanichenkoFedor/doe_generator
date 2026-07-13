@@ -19,7 +19,7 @@ def delete_rows_below(curr_sheet, start_row):
     for row in range(max_row, start_row - 1, -1):
         curr_sheet.delete_rows(row)
 
-workbook = load_workbook('start.xlsx')
+workbook = load_workbook('data/excel_doe/start.xlsx')
 #workbook = load_workbook('recipe_oksanichenko.xlsx')
 original_sheet = workbook['Start list']
 
